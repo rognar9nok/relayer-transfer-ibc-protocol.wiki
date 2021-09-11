@@ -24,8 +24,8 @@ output
    rly config init
  ```
  Check the current version
-
-`rly version`
+```rly version
+```
 
 We receive an answer `version: 0.9.3
 commit: 4b81fa59055e3e94520bdfae1debe2fe0b747dc1
