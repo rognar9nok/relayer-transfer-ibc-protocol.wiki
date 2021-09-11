@@ -54,7 +54,7 @@ source $HOME/.profile
 rly version
 `
 
-We receive an answer ***version: 0.9.3
+We receive an answer **_version: 0.9.3
 commit: 4b81fa59055e3e94520bdfae1debe2fe0b747dc1
 cosmos-sdk: v0.42.4
-go: go1.16.5 linux/amd64***
+go: go1.16.5 linux/amd64_**
