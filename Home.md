@@ -61,11 +61,11 @@ go: go1.16.5 linux/amd64*
 
 ### After installing the relayer, go to and edit config.yaml.
 
-By default, the config should be located at this path (you can use any other editor)
+ By default, the config should be located at this path (you can use any other editor)
 
    `nano /root/.relayer/config/config.yaml`
 
-*Add the following to config.yaml*
+ Add the following to config.yaml
 
 ```
 global:
@@ -89,28 +89,29 @@ chains:
   trusting-period: 48h
 paths: {}
 ```
-*Next, import the keys for the relay to use them when signing and relaying transactions*
+ Next, import the keys for the relay to use them when signing and relaying transactions
 ```
-rly keys restore umee-betanet-1 umee-wallet "your mnemonic"
-rly keys restore kichain-t-4 kichain-wallet "your mnemonic"
-```
-
-*Add keys to the chains config*
-```
-rly chains edit umee-betanet-1 key umee-wallet
-rly chains edit kichain-t-4 key kichain-wallet
-```
-*Check the list of chain keys*
-
-```
-rly keys list umee-betanet-1
-rly keys list kichain-t-4
-```
-*Check balance*
-```
-rly q bal umee-betanet-1
-rly q bal kichain-t-4
+  rly keys restore umee-betanet-1 umee-wallet "your mnemonic"
+  rly keys restore kichain-t-4 kichain-wallet "your mnemonic"
 ```
 
+ Add keys to the chains config
+```
+  rly chains edit umee-betanet-1 key umee-wallet
+  rly chains edit kichain-t-4 key kichain-wallet
+```
+ Check the list of chain keys
 
+```
+  rly keys list umee-betanet-1
+  rly keys list kichain-t-4
+```
+ Check balance
+```
+  rly q bal umee-betanet-1
+  rly q bal kichain-t-4
+```
+ Initiate the light client chains
+
+``rly light init umee-betanet-1 -f`  ( successfully created light client for umee-betanet-1 by trusting endpoint http://0.0.0.0:26657...)`
 
