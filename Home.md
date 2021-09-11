@@ -113,5 +113,5 @@ paths: {}
 ```
  Initiate the light client chains
 
-``rly light init umee-betanet-1 -f`  ( successfully created light client for umee-betanet-1 by trusting endpoint http://0.0.0.0:26657...)`
+`rly light init umee-betanet-1 -f`  `successfully created light client for umee-betanet-1 by trusting endpoint http://0.0.0.0:26657...``
 
