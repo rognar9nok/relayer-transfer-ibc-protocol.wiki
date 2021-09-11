@@ -41,7 +41,7 @@ source $HOME/.profile
 
   `go version`
 
-## Install Relayer:
+## Installing and configuring the Relayer:
 ``` 
    git clone https://github.com/cosmos/relayer.git
    cd relayer
@@ -59,7 +59,7 @@ commit: 4b81fa59055e3e94520bdfae1debe2fe0b747dc1
 cosmos-sdk: v0.42.4
 go: go1.16.5 linux/amd64*
 
-### After installing the relayer, go to and edit config.yaml.
+ After installing the relayer, go to and edit config.yaml
 
  By default, the config should be located at this path (you can use any other editor)
 
@@ -127,7 +127,7 @@ paths: {}
 
   `rly chains list` 
 
-If the answer is identical, then continue on. *0: umee-betanet-1       -> key(✔) bal(✔) light(✔) path(✔)
+  If the answer is identical, then continue on: *0: umee-betanet-1       -> key(✔) bal(✔) light(✔) path(✔)
  1: kichain-t-4          -> key(✔) bal(✔) light(✔) path(✔)*
 
 ### The next step is to create id, connection, channel.
@@ -138,13 +138,12 @@ If the answer is identical, then continue on. *0: umee-betanet-1       -> key(�
 
  `rly paths list -d` *path check ibc-1  -> chns(✔) clnts(✔) conn(✔) chan(✔) (kichain-t-4:transfer<>umee-betanet-1:transfer)*
 
- **We made the connection between Kichain and Umee. It remains to execute the ibc transaction from one chain to another.**
+  We made the connection between Kichain and Umee. It remains to execute the ibc transaction from one chain to another
 
- `rly tx transfer kichain-t-4 umee-betanet-1 1000000utki umee13.... --path ibc-1`
+ `rly tx transfer kichain-t-4 umee-betanet-1 1000000utki umee13.... --path ibc-1` *[kichain-t-4]@{xxx} - msg(0:transfer) hash(xxx)*
 
- If everything went well, then you will receive a hash with the completed transaction, congratulations!
+  If everything went well, then you will receive a hash with the completed transaction, congratulations!
 
- `✔ [kichain-t-4]@{xxx} - msg(0:transfer) hash(xxx)`
 
 
 
