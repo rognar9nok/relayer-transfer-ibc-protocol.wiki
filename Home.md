@@ -9,14 +9,17 @@ In this example, the relayer will be installed on a server with Umee chain.
 If the answer is the same, then everything is fine, we continue.
 `receive_enabled: true
  send_enabled: true`
+
 Checking the current version
 `git version`
 Output
 `git version 2.25.1`
 
 ## Install Relayer:
-``` git clone https://github.com/cosmos/relayer.git
+``` 
+   git clone https://github.com/cosmos/relayer.git
    cd relayer
    git checkout v0.9.3
    make install
-   rly config init ```
+   rly config init
+ ```
