@@ -23,8 +23,10 @@ output
    make install
    rly config init
  ```
- check the current version
+ Check the current version
+
 `rly version`
+
 We receive an answer `version: 0.9.3
 commit: 4b81fa59055e3e94520bdfae1debe2fe0b747dc1
 cosmos-sdk: v0.42.4
