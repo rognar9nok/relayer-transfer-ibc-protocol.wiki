@@ -24,6 +24,7 @@ output
    rly config init
  ```
  Check the current version
+
 ```rly version```
 
 We receive an answer `version: 0.9.3
