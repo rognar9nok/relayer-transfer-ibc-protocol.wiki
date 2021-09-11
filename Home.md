@@ -1,13 +1,12 @@
 ![markdown logo](https://github.com/rognar9nok/relayer-transfer-ibc-protocol/blob/https/github.com/rognar9nok/testnets-1/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%20(257).png)
 
-
 # Relayer IBC transfer guide 
  In order to perform an IBC transfer, we need to have 2 or more chains. If relayer installed separately from clients, for this needs to be changed in the client config file laddr = "tcp: //0.0.0.0: 26657"
 
 In this example, the relayer will be installed on a server with Umee chain.
 
 ## First you need to check if the chains support the IBC protocol.
-`umeed q ibc-transfer params` 
+ `umeed q ibc-transfer params` 
 
 If the answer is the same, then everything is fine, we continue.
 
@@ -15,9 +14,9 @@ If the answer is the same, then everything is fine, we continue.
  send_enabled: true*
 
 Checking the current version
-`git version`
+ `git version`
 output
-*git version 2.25.1*
+ *git version 2.25.1*
 
 ## Install Golang (go)
 1) Remove any existing installation of go
@@ -55,7 +54,7 @@ source $HOME/.profile
  Check the current version
 
 ` 
-rly version
+ rly version
 `
 *version: 0.9.3
 commit: 4b81fa59055e3e94520bdfae1debe2fe0b747dc1
@@ -126,7 +125,7 @@ paths: {}
 
  Check paths
 
- `rly paths show ibc-1 --yaml`
+  `rly paths show ibc-1 --yaml`
 
   `rly chains list` 
 
@@ -137,13 +136,13 @@ paths: {}
 
  This can be done manually or automatically with the command below:
 
- `rly tx link ibc-1`
+  `rly tx link ibc-1`
 
- `rly paths list -d` *path check ibc-1  -> chns(✔) clnts(✔) conn(✔) chan(✔) (kichain-t-4:transfer<>umee-betanet-1:transfer)*
+  `rly paths list -d` *path check ibc-1  -> chns(✔) clnts(✔) conn(✔) chan(✔) (kichain-t-4:transfer<>umee-betanet-1:transfer)*
 
   We made the connection between Kichain and Umee. It remains to execute the ibc transaction from one chain to another
 
- `rly tx transfer kichain-t-4 umee-betanet-1 1000000utki umee13.... --path ibc-1` *[kichain-t-4]@{xxx} - msg(0:transfer) hash(xxx)*
+  `rly tx transfer kichain-t-4 umee-betanet-1 1000000utki umee13.... --path ibc-1` *[kichain-t-4]@{xxx} - msg(0:transfer) hash(xxx)*
 
   If everything went well, then you will receive a hash with the completed transaction, congratulations!
 
