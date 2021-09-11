@@ -55,9 +55,6 @@ source $HOME/.profile
 rly version
 `
 *version: 0.9.3
-
 commit: 4b81fa59055e3e94520bdfae1debe2fe0b747dc1
-
 cosmos-sdk: v0.42.4
-
 go: go1.16.5 linux/amd64*
