@@ -14,9 +14,9 @@ Checking the current version
 Output
 `git version 2.25.1`
 
-##Install Relayer:
+## Install Relayer:
 ```git clone https://github.com/cosmos/relayer.git
-cd relayer
-git checkout v0.9.3
-make install
-rly config init```
+   cd relayer
+   git checkout v0.9.3
+   make install
+   rly config init
