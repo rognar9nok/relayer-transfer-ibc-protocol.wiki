@@ -12,7 +12,7 @@ If the answer is the same, then everything is fine, we continue.
 
 Checking the current version
 `git version`
-Output
+output
 `git version 2.25.1`
 
 ## Install Relayer:
@@ -23,3 +23,4 @@ Output
    make install
    rly config init
  ```
+`rly version` #check the current version
