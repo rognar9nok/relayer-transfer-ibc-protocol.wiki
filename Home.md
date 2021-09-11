@@ -8,4 +8,4 @@ In this example, the relayer will be installed on a server with Umee chain.
 
 If the answer is the same, then everything is fine, we continue.
 `receive_enabled: true
- send_enabled: true
+ send_enabled: true`
