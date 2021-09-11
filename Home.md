@@ -130,6 +130,23 @@ paths: {}
 If the answer is identical, then continue on. *0: umee-betanet-1       -> key(✔) bal(✔) light(✔) path(✔)
  1: kichain-t-4          -> key(✔) bal(✔) light(✔) path(✔)*
 
+### The next step is to create id, connection, channel.
+
+ This can be done manually or automatically with the command below:
+
+ `rly tx link ibc-1`
+
+ `rly paths list -d` *path check ibc-1  -> chns(✔) clnts(✔) conn(✔) chan(✔) (kichain-t-4:transfer<>umee-betanet-1:transfer)*
+
+ **We made the connection between Kichain and Umee. It remains to execute the ibc transaction from one chain to another.**
+
+ `rly tx transfer kichain-t-4 umee-betanet-1 1000000utki umee13.... --path ibc-1`
+
+ If everything went well, then you will receive a hash with the completed transaction, congratulations!
+
+ `✔ [kichain-t-4]@{xxx} - msg(0:transfer) hash(xxx)`
+
+
 
 
 
