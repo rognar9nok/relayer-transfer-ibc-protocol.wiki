@@ -58,3 +58,59 @@ rly version
 commit: 4b81fa59055e3e94520bdfae1debe2fe0b747dc1
 cosmos-sdk: v0.42.4
 go: go1.16.5 linux/amd64*
+
+### After installing the relayer, go to and edit config.yaml.
+
+By default, the config should be located at this path (you can use any other editor)
+
+   `nano /root/.relayer/config/config.yaml`
+
+*Add the following to config.yaml*
+
+```
+global:
+  api-listen-addr: :5183
+  timeout: 30s
+  light-cache-size: 20
+chains:
+- key:
+  chain-id: umee-betanet-1
+  rpc-addr: http://0.0.0.0:26657
+  account-prefix: umee
+  gas-adjustment: 1.5
+  gas-prices: 0.025uumee
+  trusting-period: 48h
+- key:
+  chain-id: kichain-t-4
+  rpc-addr: http://ip-address:26657
+  account-prefix: tki
+  gas-adjustment: 1.5
+  gas-prices: 0.025utki
+  trusting-period: 48h
+paths: {}
+```
+*Next, import the keys for the relay to use them when signing and relaying transactions*
+```
+rly keys restore umee-betanet-1 umee-wallet "your mnemonic"
+rly keys restore kichain-t-4 kichain-wallet "your mnemonic"
+```
+
+*Add keys to the chains config*
+```
+rly chains edit umee-betanet-1 key umee-wallet
+rly chains edit kichain-t-4 key kichain-wallet
+```
+*Check the list of chain keys*
+
+```
+rly keys list umee-betanet-1
+rly keys list kichain-t-4
+```
+*Check balance*
+```
+rly q bal umee-betanet-1
+rly q bal kichain-t-4
+```
+
+
+
