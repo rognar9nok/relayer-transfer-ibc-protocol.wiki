@@ -7,8 +7,8 @@ In this example, the relayer will be installed on a server with Umee chain.
 `umeed q ibc-transfer params` 
 
 If the answer is the same, then everything is fine, we continue.
-**receive_enabled: true
- send_enabled: true**
+__receive_enabled: true
+ send_enabled: true__
 
 Checking the current version
 `git version`
@@ -25,9 +25,11 @@ output
  ```
  Check the current version
 
-`` rly version ``
+` 
+rly version
+`
 
-We receive an answer **version: 0.9.3
+We receive an answer __version: 0.9.3
 commit: 4b81fa59055e3e94520bdfae1debe2fe0b747dc1
 cosmos-sdk: v0.42.4
-go: go1.16.5 linux/amd64**
+go: go1.16.5 linux/amd64__
