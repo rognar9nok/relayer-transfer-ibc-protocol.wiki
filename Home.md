@@ -15,6 +15,31 @@ Checking the current version
 output
 ***git version 2.25.1***
 
+## Install Golang (go)
+1) Remove any existing installation of go
+
+`sudo rm -rf /usr/local/go`
+
+2) Install latest/required Go version (installing go1.16.5)
+
+`curl https://dl.google.com/go/go1.16.5.linux-amd64.tar.gz | sudo tar -C/usr/local -zxvf -`
+
+3) Update env variables to include go
+
+```
+cat <<'EOF' >>$HOME/.profile
+export GOROOT=/usr/local/go
+export GOPATH=$HOME/go
+export GO111MODULE=on
+export PATH=$PATH:/usr/local/go/bin:$HOME/go/bin
+EOF
+
+source $HOME/.profile
+```
+4) Check the version of go installed
+
+`go version`
+
 ## Install Relayer:
 ``` 
    git clone https://github.com/cosmos/relayer.git
