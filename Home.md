@@ -89,7 +89,7 @@ chains:
   trusting-period: 48h
 paths: {}
 ```
-####Import the keys for the relay to use them when signing and relaying transactions
+ Import the keys for the relay to use them when signing and relaying transactions
 ```
   rly keys restore umee-betanet-1 umee-wallet "your mnemonic"
   rly keys restore kichain-t-4 kichain-wallet "your mnemonic"
@@ -111,7 +111,7 @@ paths: {}
   rly q bal umee-betanet-1
   rly q bal kichain-t-4
 ```
-####Initiate the light client chains
+  Initiate the light client chains
 
   `rly light init umee-betanet-1 -f` *successfully created light client for umee-betanet-1 by trusting endpoint http://0.0.0.0:26657...*
 
@@ -125,12 +125,10 @@ paths: {}
 
  `rly paths show ibc-1 --yaml`
 
-  `rly chains list`
+  `rly chains list` 
 
-```
-0: umee-betanet-1       -> key(✔) bal(✔) light(✔) path(✔)
- 1: kichain-t-4          -> key(✔) bal(✔) light(✔) path(✔)
-```
+If the answer is identical, then continue on. *0: umee-betanet-1       -> key(✔) bal(✔) light(✔) path(✔)
+ 1: kichain-t-4          -> key(✔) bal(✔) light(✔) path(✔)*
 
 
 
