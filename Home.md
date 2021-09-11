@@ -1,3 +1,5 @@
+[logo]: https://github.com/rognar9nok/relayer-transfer-ibc-protocol/blob/https/github.com/rognar9nok/testnets-1/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%20(257).png
+
 
 # Relayer IBC transfer guide 
  In order to perform an IBC transfer, we need to have 2 or more chains. If relayer installed separately from clients, for this needs to be changed in the client config file laddr = "tcp: //0.0.0.0: 26657"
